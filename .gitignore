@@ -1,0 +1,14 @@
+# Dependencies (build-time Tailwind CSS CLI only)
+node_modules/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE config
+.vscode/
+.idea/
+
+# Compiled Tailwind output (src/styles/output.css) is intentionally tracked for zero-build static hosting.

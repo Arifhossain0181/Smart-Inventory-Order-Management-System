@@ -1,0 +1,17 @@
+/* Responsive utilities for mobile cards, tables, and narrow screens */
+
+@media (max-width: 767px) {
+  .sf-mobile-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-sf-fade-in,
+  .animate-sf-slide-in,
+  .animate-sf-scale-in {
+    animation: none !important;
+  }
+}

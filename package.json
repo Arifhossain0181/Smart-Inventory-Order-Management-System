@@ -1,0 +1,16 @@
+{
+  "name": "stockflow-inventory-oms",
+  "version": "1.0.0",
+  "description": "StockFlow - Smart Inventory & Order Management System built with HTML5, Tailwind CSS, and Vanilla ES6+ JavaScript.",
+  "type": "module",
+  "scripts": {
+    "dev:css": "npx @tailwindcss/cli -i ./src/styles/main.css -o ./src/styles/output.css --watch",
+    "build:css": "npx @tailwindcss/cli -i ./src/styles/main.css -o ./src/styles/output.css --minify",
+    "test": "node --test src/tests/*.test.js",
+    "serve": "npx --yes serve . -l 4173"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
